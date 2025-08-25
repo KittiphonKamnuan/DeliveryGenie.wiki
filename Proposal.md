@@ -11,10 +11,10 @@
 
 | ชื่อ | รหัสนักศึกษา | GitHub | บทบาท |
 |------|------------|--------|------|
-| กิตติธัช เด่นสกุลประเสริฐ | 6609650079 | [[@Kittithatdensakulprasert](https://github.com/Kittithatdensakulprasert)](https://github.com/Kittithatdensakulprasert) | Backend Developer |
-| กิตติภณ คำนวล | 6609650186 | [[@KittiphonKamnuan](https://github.com/KittiphonKamnuan)](https://github.com/KittiphonKamnuan) | Project Manager |
-| พชร พรพงศ์ | 6609650509 | [[@Phachara6609650509](https://github.com/Phachara6609650509)](https://github.com/Phachara6609650509) | Frontend Developer |
-| จุติณัฏฐ์ รัตนะมงคลกุล | 6609650228 | [[@Jutinut-BBBOMB](https://github.com/Jutinut-BBBOMB)](https://github.com/Jutinut-BBBOMB) | Data Engineer |
+| กิตติธัช เด่นสกุลประเสริฐ | 6609650079 | [[@Kittithatdensakulprasert](https://github.com/Kittithatdensakulprasert)] | Backend Developer |
+| กิตติภณ คำนวล | 6609650186 | [[@KittiphonKamnuan](https://github.com/KittiphonKamnuan)] | Project Manager |
+| พชร พรพงศ์ | 6609650509 | [[@Phachara6609650509](https://github.com/Phachara6609650509)] | Frontend Developer |
+| จุติณัฏฐ์ รัตนะมงคลกุล | 6609650228 | [[@Jutinut-BBBOMB](https://github.com/Jutinut-BBBOMB)] | Data Engineer |
 
 ---
 
