@@ -106,3 +106,40 @@ Business Impact
 - เพิ่มรายได้ จากการรับออเดอร์ได้มากขึ้นในเวลาเดียวกัน
 - เสริมสร้างภาพลักษณ์ ในการให้บริการที่รวดเร็วและเชื่อถือได้
 - ลดการปล่อยมลพิษ จากการใช้น้ำมันที่มีประสิทธิภาพและเส้นทางที่สั้นลง
+
+
+## **Data Sources**
+
+### Primary Data Sources
+**Order Management System (Structured)**
+* Database: PostgreSQL (AWS RDS)
+* ข้อมูล: order_id, customer_address, delivery_time_window, package_details, priority_level
+* Volume: 3,000-5,000 orders ต่อวัน
+* Update frequency: Real-time
+
+**GPS Tracking Data (Semi-structured)**
+*Format: JSON streams from mobile tracking applications
+*ข้อมูล: vehicle_id, latitude, longitude, timestamp, speed, direction
+*Update frequency: ทุก 10-15 วินาที ระหว่างการจัดส่ง
+*Volume: 50 vehicles × 240 data points/hour = 288,000 data points/day
+
+**Traffic and Route Data (Semi-structured)**
+*Source: Google Maps API, HERE Maps API
+*ข้อมูล: real-time traffic conditions, estimated travel time, route alternatives
+*Update frequency: ทุก 2-5 นาที
+*Volume: 15,000-25,000 API calls ต่อวัน
+
+### Supporting Data Sources
+**Historical Delivery Performance (Structured)**
+*Database: PostgreSQL historical tables
+*ข้อมูล: 3 ปีที่ผ่านมาของรูปแบบการจัดส่ง, เวลาที่ใช้, ปัญหาที่เกิดขึ้น
+*Volume: 2.5 million historical records
+
+**Weather Data (Semi-structured)**
+*Source: OpenWeatherMap API
+*ข้อมูล: temperature, rainfall, visibility, wind speed
+*Impact: ส่งผลต่อความเร็วในการขับขี่และเวลาการจัดส่ง
+
+**Driver Application Usage Data (Semi-structured)**
+*Format: Application logs and user behavior data
+*ข้อมูล: delivery status updates, navigation usage, break times, exceptions
