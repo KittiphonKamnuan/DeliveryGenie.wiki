@@ -143,3 +143,32 @@ Business Impact
 **Driver Application Usage Data (Semi-structured)**
 *Format: Application logs and user behavior data
 *ข้อมูล: delivery status updates, navigation usage, break times, exceptions
+
+## **5Vs Snapshot Analysis**
+### Volume
+* คำสั่งซื้อ: 3,000–5,000 รายการ/วัน
+* การติดตาม GPS: 288,000 จุดข้อมูล/วัน จากรถ 50 คัน
+* การเรียกใช้งาน API: 20,000 ครั้ง/วัน สำหรับแผนที่/การจราจร
+* บันทึกการทำงานของแอปพลิเคชัน (Application Logs): ประมาณ 500MB/วัน
+* ปริมาณรวมต่อวัน: 2–3 GB/วัน หรือประมาณ 800GB–1TB ต่อปี
+### Velocity
+* การอัปเดตการติดตาม GPS ทุก ๆ 10–15 วินาที
+* การคำนวณเส้นทางใหม่ต้องเสร็จสิ้นภายใน 30 วินาที
+* การอัปเดตข้อมูลการจราจรทุก ๆ 2–5 นาที
+* การอัปเดตสถานะคำสั่งซื้อแบบเรียลไทม์สำหรับการติดตามของลูกค้า
+* การรีเฟรชแดชบอร์ดทุก ๆ 30 วินาที
+### Variety
+* Structured Data: PostgreSQL tables (orders, vehicles, routes, performance metrics)
+* Semi-structured Data: JSON from GPS devices, API responses (maps, weather), mobile app logs
+* Unstructured Data: Delivery photos, customer feedback text, driver notes, exception reports
+### Veracity
+* การสูญหายของสัญญาณ GPS ในอุโมงค์และพื้นที่อาคารสูง (ข้อมูลสูญหาย 5–8%)
+* ความล่าช้าของ API ข้อมูลจราจรในชั่วโมงเร่งด่วน (ล่าช้า 1 นาที)
+* ความผิดพลาดจากการกรอกข้อมูลด้วยตนเองของคนขับ (อัตราความผิดพลาด 3–5%)
+* ปัญหาการเชื่อมต่อเครือข่ายที่ส่งผลกระทบต่อการอัปเดตแบบเรียลไทม์
+### Value
+* การลดต้นทุนด้วยการประหยัดเชื้อเพลิงและการวางแผนเส้นทางที่เหมาะสม
+* การเพิ่มประสิทธิภาพการดำเนินงานและความสามารถในการจัดส่ง
+* การยกระดับความพึงพอใจและการรักษาลูกค้า
+* การสร้างความได้เปรียบในการแข่งขันผ่านความเป็นผู้นำด้านเทคโนโลยี
+* การลดผลกระทบต่อสิ่งแวดล้อม
