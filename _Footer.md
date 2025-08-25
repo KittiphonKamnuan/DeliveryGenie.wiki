@@ -3,6 +3,6 @@
     <strong>DeliveryGenie</strong> | CS341 Big Data Engineering<br>
     <a href="https://github.com/KittiphonKamnuan/DeliveryGenie">📦 Repository</a> | 
     <a href="https://github.com/KittiphonKamnuan/DeliveryGenie/issues">🐛 Issues</a> | 
-    <a href="mailto:team@deliverygenie.com">📧 Contact</a>
+    <a href="mailto:yiyophone8266@gmail.com">📧 Contact</a>
   </small>
 </div>
