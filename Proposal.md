@@ -13,7 +13,7 @@ Name | Student ID | GitHub | Role
 พชร พรพงศ์ | 6609650509 | @Phachara6609650509 | Frontend Developer
 จุติณัฏฐ์ รัตนะมงคลกุล | 6609650228 | @Jutinut-BBBOMB | Data Engineer
 
-# Problem Statement: AI-based Route Optimization for Last-Mile Delivery
+# Problem Statement
 
 ## Executive Summary
 
