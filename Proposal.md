@@ -109,18 +109,20 @@ Last-mile delivery ในปัจจุบันประสบปัญหา�
 
 10. Megatech Thailand. (September 22, 2020). THE LAST-MILE SHOWDOWN. Retrieved from https://megatechthailand.com/en/logistics-suppy-chain/the-last-mile-showdown
 
-### Objectives
-
 ***
 
-## Business Objectives (Quantitative)
+## Objectives
+
+Business Objectives (Quantitative)
+
 ลดเวลาจัดส่งเฉลี่ย 30% จาก 45 นาที เป็น 31 นาที ต่อออเดอร์
 ลดค่าใช้จ่ายน้ำมัน 25% ผ่านการเลือกเส้นทางที่เหมาะสมและการลดระยะทางรวม
 เพิ่มความพึงพอใจลูกค้า จาก 3.2/5 เป็น 4.5/5 ผ่านการจัดส่งที่ตรงเวลา
 เพิ่มจำนวนการจัดส่งต่อวัน 20% ด้วยประสิทธิภาพที่ดีขึ้นของแต่ละคันรถ
 เพิ่มการใช้ประโยชน์ของยานพาหนะ จาก 65% เป็น 85%
 
-## Business Impact
+Business Impact
+
 ลดต้นทุนดำเนินงาน ประมาณ 2.5-3 ล้านบาทต่อปี สำหรับบริษัทขนาดกลาง
 เพิ่มรายได้ จากการรับออเดอร์ได้มากขึ้นในเวลาเดียวกัน
 เสริมสร้างภาพลักษณ์ ในการให้บริการที่รวดเร็วและเชื่อถือได้
