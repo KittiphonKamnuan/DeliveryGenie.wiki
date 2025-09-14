@@ -115,7 +115,7 @@ Last-mile delivery ในปัจจุบันประสบปัญหา�
 
 ## ปริมาณ (Volume)
 **การสร้างข้อมูลรายวัน:**
-- **คำสั่งซื้อ:** 3,000-5,000 records/day
+- **คำสั่งซื้อ:** 60,000–150,000 orders/day
 - **การติดตาม GPS:** 288,000 data points/day จากรถ 50 คัน
 - **การเรียก API:** 20,000 map/traffic requests/day
 - **Application Logs:** ~500MB/day
