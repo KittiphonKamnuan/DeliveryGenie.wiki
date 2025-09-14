@@ -127,7 +127,6 @@ Last-mile delivery ในปัจจุบันประสบปัญหา�
 - การคำนวณเส้นทางใหม่ต้องเสร็จภายใน 30 วินาที
 - การอัปเดตข้อมูลการจราจรทุก 2-5 นาที
 - การอัปเดตสถานะออเดอร์แบบ live สำหรับการติดตามลูกค้า
-- การรีเฟรช dashboard ทุก 30 วินาที
 
 ## ความหลากหลาย (Variety)
 **Structured Data:** PostgreSQL tables (orders, vehicles, routes, performance metrics)
