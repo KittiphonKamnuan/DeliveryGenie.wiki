@@ -50,9 +50,8 @@ Last-mile delivery ในปัจจุบันประสบปัญหา�
 ### ข้อจำกัดด้านโครงสร้างพื้นฐาน
 
 **ปัญหาโครงสร้างพื้นฐาน**
-- กรุงเทพฯ ณ วันที่ 30 กันยายน 2566 มี **รถจดทะเบียนสะสมในพื้นที่กรุงเทพมหานครมีจำนวน 11,910,000 กว่าคัน** ซึ่งถือว่าเยอะมากถ้าเทียบกับขนาดพื้นที่ของการจราจรในกรุงเทพ
-- มีพื้นที่ผิวถนน**เพียง 8%** เปรียบเทียบกับ **20-30% ในเมืองตะวันตก** (Transport in Bangkok, Wikipedia, 2024)
-- รถและรถจักรยานยนต์เพิ่มขึ้น**ทุกวันละ 700 และ 400 คัน** ตามลำดับ
+- กรุงเทพฯ ณ วันที่ 30 กันยายน 2566 มี **รถจดทะเบียนสะสมในพื้นที่กรุงเทพมหานครมีจำนวน 11,910,000 กว่าคัน** ซึ่งถือว่าเยอะมากถ้าเทียบกับขนาดพื้นที่ของการจราจรในกรุงเทพ และมีแนวโน้มที่จะเพิ่มขึ้นอย่างต่อเนื่อง (ฺBMA Data Center)
+- กรุงเทพฯมีพื้นที่ผิวถนน**เพียง 8%** เปรียบเทียบกับ **20-30% ในเมืองตะวันตก** (chartercitiesinstitute.com)
 
 ### ศักยภาพผลกระทบทางธุรกิจ
 
@@ -351,8 +350,10 @@ Last-mile delivery ในปัจจุบันประสบปัญหา�
 
 7. Beerkaew, A., Jarungrattanapong, R., Nabangchang, O., & Tambunlertchai, K. (2024). The Cost of Traffic Congestion and Marginal Cost of Delay in Bangkok Metropolis. *Asian Journal of Applied Economics*, 31(2), 50–64.
 
-8. Transport in Bangkok. (2024). *Wikipedia*. Retrieved from https://en.wikipedia.org/wiki/Transport_in_Bangkok
+8. As of September 30, 2023, the number of registered vehicles in Bangkok is over 11,910,000. Retrieved from https://pr-bangkok.com/insite/AnnualReport2568/mobile/index.html#p=28
 
-9. TechWire Asia. (April 12, 2022). Thailand's last-mile delivery market facing an oversupply. Retrieved from https://techwireasia.com/2022/04/thailands-last-mile-delivery-market-facing-an-oversupuly/
+9. Bangkok has only 8% road surface area compared to 20-30% in western cities. Retrieved from https://chartercitiesinstitute.org/blog-posts/where-i-live-bangkok-thailand/
 
-10. Megatech Thailand. (September 22, 2020). THE LAST-MILE SHOWDOWN. Retrieved from https://megatechthailand.com/en/logistics-suppy-chain/the-last-mile-showdown/
+10. TechWire Asia. (April 12, 2022). Thailand's last-mile delivery market facing an oversupply. Retrieved from https://techwireasia.com/2022/04/thailands-last-mile-delivery-market-facing-an-oversupuly/
+
+11. Megatech Thailand. (September 22, 2020). THE LAST-MILE SHOWDOWN. Retrieved from https://megatechthailand.com/en/logistics-suppy-chain/the-last-mile-showdown/
