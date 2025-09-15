@@ -88,3 +88,26 @@ graph LR
 
     classDef aws fill:#ff9900,color:#fff
     class B,C,D,F,G,H,I,J,K,M,N,O,P,R,T,U aws
+
+## Challenges & Solutions ที่พบและวิธีแก้ไข
+
+### 1. Data Volume Challenge
+**ปัญหา:** GPS tracking data 22M points/day เกินขีดจำกัดการประมวลผล
+**วิธีแก้:** 
+- ใช้ Amazon SQS สำหรับ message queuing
+- Implement batch processing (1000 records/batch)
+- Auto-scaling Lambda functions
+
+### 2. API Rate Limiting  
+**ปัญหา:** Google Maps API จำกัด 2,500 requests/day
+**วิธีแก้:**
+- Redis caching (5-minute TTL)
+- Batch coordinate requests
+- Fallback ใช้ historical traffic patterns
+
+### 3. Data Quality Issues
+**ปัญหา:** GPS coordinates มี outliers นอกประเทศไทย
+**วิธีแก้:**
+- Validation rules (lat: 13-19, lng: 97-106)
+- Quarantine invalid data to S3
+- Speed validation (<120 km/h)
