@@ -1,6 +1,8 @@
-<img width="1602" height="501" alt="Screenshot 2025-09-15 171113" src="https://github.com/user-attachments/assets/e5906404-0717-49fb-98fd-a4e0937d24ff" />
-# การออกแบบ Workflow ของ Ingestion → Storage พร้อมเหตุผล
 ## 1. Data Source Analysis & Ingestion Strategy
+
+<img width="1602" height="501" alt="Screenshot 2025-09-15 171113" src="https://github.com/user-attachments/assets/e5906404-0717-49fb-98fd-a4e0937d24ff" />
+
+# การออกแบบ Workflow ของ Ingestion → Storage พร้อมเหตุผล
 
 ### 1.1 GPS Tracking Data
 
@@ -104,6 +106,40 @@ Volume: 3 ปีของข้อมูล
 * จัดการค่าที่หายไป: กำหนดนโยบายชัดเจน เช่น เติมค่าด้วยค่าเฉลี่ยหรือเว้นระเบียนที่หายมากเกินไป
 
 * ตรวจสอบค่าผิดปกติ: ตรวจสอบและลบ/แก้ไข outliers เพื่อให้การวิเคราะห์และโมเดลมีความแม่นยำ
+
+## EDA : Routes API Attributes
+### Overview 
+วิเคราะห์เฉพาะ Attributes ของ ComputeRoutes API ที่เลือกใช้จริง เพื่อดูความสัมพันธ์ของข้อมูลและนำไปใช้ปรับปรุงในการ Tracking
+
+| Attribute | Type | Description | Use in Tracking |
+|------|------------|--------|------|
+| origin | Waypoint | จุดเริ่มต้นของเส้นทาง | ใช้เป็นตำแหน่งเริ่มต้นของ vehicle tracking |
+| destination | Waypoint | จุดปลายทาง | ใช้เป็นตำแหน่งสิ้นสุดเพื่อประเมิน ETA |
+| travelMode | Enum | DRIVE, WALK, TRANSIT | เลือก mode ให้ตรงกับยานพาหนะที่ tracking |
+| routingPreference | Enum | TRAFFIC_AWARE, TRAFFIC_AWARE_OPTIMAL | ให้ ETA ใกล้เคียงกับ real-time traffic |
+| optimizeWaypointOrder | Boolean | จัดลำดับจุดแวะให้ดีที่สุด | ลดเวลาส่งของรวมทั้ง route |
+| polyline / encodedPolyline| Object| พิกัดเส้นทางทั้งหมด|ตรวจสอบว่ารถวิ่งตามเส้นทางจริง|
+| polylineDetails| Object| ข้อมูล segment-level เช่น traffic, closure | วิเคราะห์ความล่าช้าหรือเหตุขัดข้อง |
+| routeLabels| Enum| DEFAULT, ALTERNATIVE, FUEL\_EFFICIENT| ใช้เลือกเส้นทางที่เหมาะสมที่สุด |
+| distanceMeters| Integer| ระยะทางทั้งหมด| ใช้วิเคราะห์ performance เช่น km/day |
+| duration| Duration| เวลาเดินทางรวม (พร้อม traffic)| วัด ETA ความแม่นยำ |
+| staticDuration| Duration  | เวลาไม่คำนวณ traffic                  | ใช้เปรียบเทียบผลกระทบของ traffic |
+| legs[]| Array| Segment ระหว่าง waypoints| วิเคราะห์ per-leg ETA และ completion |
+| steps[]| Array| Maneuvers ละเอียด | ใช้ตรวจสอบ real-time progress |
+| warnings[]| String[]| แจ้งเตือนพิเศษ| แจ้งทีม logistics ให้ reroute ถ้าจำเป็น |
+| viewport| Bounds| Bounding box ของ route| ใช้แสดงใน map visualization |
+| routeToken| String| สำหรับ Navigation SDK | ใช้ reconstruct route หรือ reroute |
+
+### Type Analysis
+* Waypoint: จุดบนแผนที่ มักระบุด้วย latitude และ longitude  ใช้คำนวณระยะทาง, แสดงเส้นทาง, ติดตามตำแหน่งเริ่มต้น/ปลายทาง/จุดแวะ Ex. { "lat": 13.7563, "lng": 100.5018 }
+* Enum:  ค่าเลือกจากชุดค่าที่กำหนดไว้ล่วงหน้า ใช้วิเคราะห์การกระจายของ travelMode, routingPreference, routeLabels
+* Boolean:  ตรวจสอบว่ามีการเปิด optimizeWaypointOrder หรือไม่, ใช้กรองเส้นทางที่ optimize / ไม่ optimize Object:  เก็บ polylineDetails, ข้อมูล traffic segment, ใช้ตัดสินใจ reroute 
+* Integer: แทนค่า distanceMeters, จำนวน, หรือ metric อื่น ๆ 
+* Duration:  เปรียบเทียบ ETA กับ staticDuration, วิเคราะห์ผลกระทบของ traffic, รวมเวลาเดินทางทั้งหมด Array: เก็บ legs[], steps[], warnings[] ใช้ทำ per-leg / per-step analysis 
+* String: เก็บ routeToken, warnings, label สำหรับ lookup, mapping หรือ alert 
+* Bounds: ขอบเขตพื้นที่แผนที่ (lat/lng rectangle) ใช้แสดง route บนแผนที่, วิเคราะห์พื้นที่ coverage, กำหนด zoom level
+
+
 
 ## 3. Challenges & Solutions ที่พบและวิธีแก้ไข
 
