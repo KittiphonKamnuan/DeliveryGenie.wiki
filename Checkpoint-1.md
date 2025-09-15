@@ -162,4 +162,4 @@ yamlCore REST APIs:
   - Vehicle tracking endpoints  
   - Route optimization endpoints
   - Real-time status WebSocket connections
-<img width="1602" height="901" alt="Screenshot 2025-09-15 171113" src="https://github.com/user-attachments/assets/e5906404-0717-49fb-98fd-a4e0937d24ff" />
+<img width="1602" height="501" alt="Screenshot 2025-09-15 171113" src="https://github.com/user-attachments/assets/e5906404-0717-49fb-98fd-a4e0937d24ff" />
