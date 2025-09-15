@@ -60,3 +60,50 @@ Frequency: One-time/Daily batch
 Volume: 3 ปีของข้อมูล
 
 เหตุผล: Bulk load สำหรับ ML training, direct connection มีประสิทธิภาพสูง
+
+graph TD
+    subgraph "GPS Pipeline (Real-time)"
+        A[GPS Devices] --> B[WebSocket API]
+        B --> C[Redis Bull Queue]
+        C --> D[PostgreSQL Hot]
+    end
+    
+    subgraph "Order Pipeline (Near Real-time)"
+        E[Orders DB] --> F[CDC - Debezium]
+        F --> G[Kafka Stream]
+        G --> H[PostgreSQL Warm]
+    end
+    
+    subgraph "Traffic Pipeline (Micro-batch)"
+        I[Google Maps API] --> J[Traffic Service]
+        K[Scheduler/Cron] --> J
+        J --> L[Redis Cache]
+        L --> M[PostgreSQL]
+    end
+    
+    subgraph "Weather Pipeline (Batch)"
+        N[Weather API] --> O[Weather Service]
+        P[Cron Job] --> O
+        O --> Q[PostgreSQL]
+    end
+    
+    subgraph "Historical Pipeline (Batch ETL)"
+        R[Historical DB] --> S[ETL Job]
+        S --> T[Data Warehouse]
+    end
+    
+    subgraph "Storage Layers"
+        D --> U[Hot Data<br/>7 days]
+        H --> V[Warm Data<br/>90 days]
+        M --> W[Operational Data]
+        Q --> W
+        T --> X[Cold Data<br/>2+ years]
+    end
+
+    classDef streaming fill:#e1f5fe
+    classDef batch fill:#f3e5f5
+    classDef storage fill:#e8f5e8
+    
+    class A,B,C,D streaming
+    class K,P,R,S batch
+    class U,V,W,X storage
