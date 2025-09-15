@@ -85,7 +85,7 @@ Volume: 3 ปีของข้อมูล
 - Speed validation (<120 km/h)
 
 ## 2. แผนดำเนินการขั้นต่อไปใน Transformation Phase
-Phase 2: Data Transformation & Processing (สัปดาห์ที่ 5-8)
+Phase 2: Data Transformation & Processing
 ### 2.1 ETL Pipeline Development
 yamlPriority Tasks:
   - Background job processing ด้วย Bull Queue
