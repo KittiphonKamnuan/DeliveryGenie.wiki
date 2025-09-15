@@ -61,35 +61,7 @@ Volume: 3 ปีของข้อมูล
 
 เหตุผล: Bulk load สำหรับ ML training, direct connection มีประสิทธิภาพสูง
 
-```mermaid
-graph LR
-    subgraph "AWS Implementation"
-        A[GPS Devices] --> B[API Gateway WebSocket]
-        B --> C[Amazon SQS/MSK]
-        C --> D[RDS PostgreSQL/Aurora]
-        
-        E[Orders] --> F[DMS CDC]
-        F --> G[Amazon MSK]
-        G --> H[Lambda Processing]
-        H --> I[RDS PostgreSQL]
-        
-        J[EventBridge] --> K[Lambda Function]
-        K --> L[Google Maps API]
-        K --> M[ElastiCache Redis]
-        M --> N[RDS PostgreSQL]
-        
-        O[EventBridge] --> P[Lambda Function]
-        P --> Q[Weather API]
-        P --> R[RDS PostgreSQL]
-        
-        S[RDS Historical] --> T[AWS Glue ETL]
-        T --> U[Redshift/S3 Data Lake]
-    end
-
-    classDef aws fill:#ff9900,color:#fff
-    class B,C,D,F,G,H,I,J,K,M,N,O,P,R,T,U aws
-
-## Challenges & Solutions ที่พบและวิธีแก้ไข
+## 3.Challenges & Solutions ที่พบและวิธีแก้ไข
 
 ### 1. Data Volume Challenge
 **ปัญหา:** GPS tracking data 22M points/day เกินขีดจำกัดการประมวลผล
