@@ -61,6 +61,38 @@ Volume: 3 ปีของข้อมูล
 
 เหตุผล: Bulk load สำหรับ ML training, direct connection มีประสิทธิภาพสูง
 
+## Data Flow Overview
+┌─────────────────────── REAL-TIME LAYER ──────────────────────┐
+│                                                              │
+│  GPS Devices ──→ WebSocket ──→ Redis Queue ──→ PostgreSQL   │
+│     (6000+)         API         (Bull)         (Hot Data)   │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+┌─────────────────────── NEAR REAL-TIME LAYER ────────────────┐
+│                                                              │
+│  Orders DB ──→ CDC ──→ Kafka Stream ──→ PostgreSQL          │
+│              (Debezium)               (Warm Data)           │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+┌─────────────────────── BATCH/MICRO-BATCH LAYER ─────────────┐
+│                                                              │
+│  Google Maps API ←── Scheduler ←── Traffic Service           │
+│         │                               │                   │
+│         └──────→ Redis Cache ──→ PostgreSQL                 │
+│                                                              │
+│  Weather API ←── Cron Job ←── Weather Service ──→ PostgreSQL│
+│                                                              │
+│  Historical DB ──→ ETL Job ──→ Data Warehouse               │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+┌─────────────────────── STORAGE TIERS ───────────────────────┐
+│                                                              │
+│  [HOT - 7 days]     [WARM - 90 days]    [COLD - 2+ years]  │
+│  Real-time Ops      Analytics         Historical/ML        │
+│  PostgreSQL + SSD   PostgreSQL         S3 Parquet         │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+
 ```mermaid
 graph LR
     subgraph "AWS Implementation"
