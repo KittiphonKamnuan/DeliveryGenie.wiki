@@ -88,7 +88,7 @@ graph LR
 
     classDef aws fill:#ff9900,color:#fff
     class B,C,D,F,G,H,I,J,K,M,N,O,P,R,T,U aws
-
+```mermaid
 
 # ผลการ Exploratory Data Analysis (EDA)
 
