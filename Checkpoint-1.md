@@ -83,3 +83,39 @@ Volume: 3 ปีของข้อมูล
 - Validation rules (lat: 13-19, lng: 97-106)
 - Quarantine invalid data to S3
 - Speed validation (<120 km/h)
+
+## 2. แผนดำเนินการขั้นต่อไปใน Transformation Phase
+Phase 2: Data Transformation & Processing (สัปดาห์ที่ 5-8)
+### 2.1 ETL Pipeline Development
+yamlPriority Tasks:
+  - Background job processing ด้วย Bull Queue
+  - Data cleaning & standardization
+  - GPS coordinate normalization 
+  - Order status aggregation
+  - Performance metric calculations
+### 2.2 Route Optimization Algorithm (Initial)
+yamlCore Features:
+  - Basic shortest path calculation
+  - Traffic-aware routing (Google Maps integration)
+  - Multi-stop delivery optimization
+  - Time window constraints
+  - Vehicle capacity constraints
+### 2.3 Real-time Data Processing
+yamlStream Processing:
+  - GPS position updates → Current vehicle locations
+  - Order status changes → Real-time tracking
+  - Traffic condition updates → Route adjustments
+  - Weather impact calculations → Delivery time estimates
+### 2.4 Data Enrichment & Business Logic
+yamlTransformation Rules:
+  - Address geocoding & standardization
+  - Distance/duration calculations
+  - Delivery zone assignments
+  - Customer preference mapping
+  - Historical performance metrics
+### 2.5 API Development
+yamlCore REST APIs:
+  - Order management endpoints
+  - Vehicle tracking endpoints  
+  - Route optimization endpoints
+  - Real-time status WebSocket connections
