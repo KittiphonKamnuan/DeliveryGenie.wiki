@@ -63,57 +63,57 @@ Volume: 3 ปีของข้อมูล
 
 ## 3.Challenges & Solutions ที่พบและวิธีแก้ไข
 
-### 1. Data Volume Challenge
+### 3.1. Data Volume Challenge
 **ปัญหา:** GPS tracking data 22M points/day เกินขีดจำกัดการประมวลผล
 **วิธีแก้:** 
 - ใช้ Amazon SQS สำหรับ message queuing
 - Implement batch processing (1000 records/batch)
 - Auto-scaling Lambda functions
 
-### 2. API Rate Limiting  
+### 3.2. API Rate Limiting  
 **ปัญหา:** Google Maps API จำกัด 2,500 requests/day
 **วิธีแก้:**
 - Redis caching (5-minute TTL)
 - Batch coordinate requests
 - Fallback ใช้ historical traffic patterns
 
-### 3. Data Quality Issues
+### 3.3. Data Quality Issues
 **ปัญหา:** GPS coordinates มี outliers นอกประเทศไทย
 **วิธีแก้:**
 - Validation rules (lat: 13-19, lng: 97-106)
 - Quarantine invalid data to S3
 - Speed validation (<120 km/h)
 
-## 2. แผนดำเนินการขั้นต่อไปใน Transformation Phase
+## 4. แผนดำเนินการขั้นต่อไปใน Transformation Phase
 Phase 2: Data Transformation & Processing
-### 2.1 ETL Pipeline Development
+### 4.1 ETL Pipeline Development
 yamlPriority Tasks:
   - Background job processing ด้วย Bull Queue
   - Data cleaning & standardization
   - GPS coordinate normalization 
   - Order status aggregation
   - Performance metric calculations
-### 2.2 Route Optimization Algorithm (Initial)
+### 4.2 Route Optimization Algorithm (Initial)
 yamlCore Features:
   - Basic shortest path calculation
   - Traffic-aware routing (Google Maps integration)
   - Multi-stop delivery optimization
   - Time window constraints
   - Vehicle capacity constraints
-### 2.3 Real-time Data Processing
+### 4.3 Real-time Data Processing
 yamlStream Processing:
   - GPS position updates → Current vehicle locations
   - Order status changes → Real-time tracking
   - Traffic condition updates → Route adjustments
   - Weather impact calculations → Delivery time estimates
-### 2.4 Data Enrichment & Business Logic
+### 4.4 Data Enrichment & Business Logic
 yamlTransformation Rules:
   - Address geocoding & standardization
   - Distance/duration calculations
   - Delivery zone assignments
   - Customer preference mapping
   - Historical performance metrics
-### 2.5 API Development
+### 4.5 API Development
 yamlCore REST APIs:
   - Order management endpoints
   - Vehicle tracking endpoints  
