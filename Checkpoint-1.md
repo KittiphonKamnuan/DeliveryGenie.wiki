@@ -61,7 +61,6 @@ Volume: 3 ปีของข้อมูล
 
 เหตุผล: Bulk load สำหรับ ML training, direct connection มีประสิทธิภาพสูง
 
-## 3. AWS Services Mapping
 ```mermaid
 graph LR
     subgraph "AWS Implementation"
