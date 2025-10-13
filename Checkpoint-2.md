@@ -581,7 +581,7 @@ const weights = {
 ### User interface
 * ได้ทำ mockup data สำหรับจำลองการเข้าใช้งานแอพพลิเคชั่น 7-11 delivery และได้ design หน้า user interface เมื่อ user ได้สั่งสินค้าและใมีสถานะการจัดส่ง
 
-<img width="483" height="752" alt="Screenshot 2025-10-13 183314" src="https://github.com/user-attachments/assets/3f2e83a4-e3ae-4152-9ec3-abed3000009a" />
+<img width="483" height="902" alt="Screenshot 2025-10-13 183314" src="https://github.com/user-attachments/assets/3f2e83a4-e3ae-4152-9ec3-abed3000009a" />
 
 
 
@@ -693,15 +693,3 @@ const weights = {
     https://trafficindex.org/bangkok/
 </code></pre>
 <hr>
-<h2>🎯 Summary Table</h2>
-
-Research | Used For | Impact on System
--- | -- | --
-7-Eleven Operations | Temperature categories | 30% weight
-Cold Chain Management | Temperature priority | 30% weight
-FEFO Strategy | Expiration handling | 25% weight
-Last-Mile Optimization | Delivery urgency | 15% weight
-Customer Convenience | Priority levels | 15% weight
-
-
-<p>**Total Coverage: 100% of algorithm weights based on research</p></body></html>
