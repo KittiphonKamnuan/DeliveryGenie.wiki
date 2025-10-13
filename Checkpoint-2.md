@@ -571,9 +571,19 @@ const weights = {
 4. **วางแผนเส้นทาง** ให้มีประสิทธิภาพ
 
 
-## User interface
-**ทำ mockup data สำหรับจำลองการเข้าใช้งานแอพพลิเคชั่น 7-11 delivery และได้ design หน้า user interface เมื่อ user ได้สั่งสินค้าและใมีสถานะการจัดส่ง**
-link user design : https://www.figma.com/design/sg3HQR5fnYEDUDtXqXu5ua/Untitled?node-id=0-1&t=PSAlfJ2oDeX5xqIO-1 
+<img width="2940" height="3946" alt="image" src="https://github.com/user-attachments/assets/c38c39af-eb6c-466f-badd-53b0b170fac4" />
+
+
+
+***
+
+
+### User interface
+* ได้ทำ mockup data สำหรับจำลองการเข้าใช้งานแอพพลิเคชั่น 7-11 delivery และได้ design หน้า user interface เมื่อ user ได้สั่งสินค้าและใมีสถานะการจัดส่ง
+
+<img width="483" height="752" alt="Screenshot 2025-10-13 183314" src="https://github.com/user-attachments/assets/3f2e83a4-e3ae-4152-9ec3-abed3000009a" />
+
+
 
 
 <html><head></head><body><h1>📚 REFERENCES</h1>
