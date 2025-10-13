@@ -571,14 +571,14 @@ const weights = {
 4. **วางแผนเส้นทาง** ให้มีประสิทธิภาพ
 
 
-<img width="2940" height="846" alt="image" src="https://github.com/user-attachments/assets/c38c39af-eb6c-466f-badd-53b0b170fac4" />
+<img width="2940" height="1046" alt="image" src="https://github.com/user-attachments/assets/c38c39af-eb6c-466f-badd-53b0b170fac4" />
 
 
 
 ***
 
 
-### User interface
+<h1>User interface</h1>
 * ได้ทำ mockup data สำหรับจำลองการเข้าใช้งานแอพพลิเคชั่น 7-11 delivery และได้ design หน้า user interface เมื่อ user ได้สั่งสินค้าและใมีสถานะการจัดส่ง
 
 <img width="483" height="972" alt="Screenshot 2025-10-13 183314" src="https://github.com/user-attachments/assets/3f2e83a4-e3ae-4152-9ec3-abed3000009a" />
