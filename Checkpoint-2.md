@@ -570,6 +570,12 @@ const weights = {
 3. **ปรับ Weights** ตามข้อมูล feedback
 4. **วางแผนเส้นทาง** ให้มีประสิทธิภาพ
 
+
+## User interface
+**ทำ mockup data สำหรับจำลองการเข้าใช้งานแอพพลิเคชั่น 7-11 delivery และได้ design หน้า user interface เมื่อ user ได้สั่งสินค้าและใมีสถานะการจัดส่ง**
+link user design : https://www.figma.com/design/sg3HQR5fnYEDUDtXqXu5ua/Untitled?node-id=0-1&t=PSAlfJ2oDeX5xqIO-1 
+
+
 <html><head></head><body><h1>📚 REFERENCES</h1>
 <p>สำหรับ <strong>DeliveryGenie Priority System</strong> - Checkpoint 2</p>
 <hr>
