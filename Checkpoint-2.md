@@ -1,3 +1,54 @@
+# 🗺️ DeliveryGenie – Map & 7-Eleven Feature
+
+## 🎯 สิ่งที่ทำไปแล้ว
+
+1.ตั้งค่าโปรเจกต์และติดตั้งเครื่องมือ
+- ติดตั้ง leaflet และ leaflet-routing-machine เพื่อใช้ทำแผนที่และเส้นทาง
+
+---
+
+2.สร้าง MapComponent เบื้องต้น
+- ทำให้แผนที่ปรากฏบนหน้าเว็บ
+- สามารถตั้งค่า center และ zoom level เริ่มต้นได้
+- จัดการ marker และ map instance ด้วย useRef / useEffect
+
+---
+
+3.ดึงข้อมูลร้าน 7-Eleven รอบมหาวิทยาลัย
+- เชื่อมต่อกับ OpenStreetMap Overpass API
+- สร้าง API endpoint /api/stores เพื่อดึงข้อมูลร้าน
+- แปลงข้อมูลให้ง่ายต่อการใช้งาน เช่น name, lat, lon, opening_hours, address
+
+---
+
+4.แสดงร้านบนแผนที่
+- วาง marker ของร้านทั้งหมดบน map
+- คลิก marker เพื่อดูข้อมูลร้าน เช่น ชื่อ, ที่อยู่, เวลาเปิด-ปิด
+
+---
+
+5.เพิ่มฟีเจอร์วางเส้นทาง (Routing)
+- ใช้ leaflet-routing-machine วางเส้นทางจากจุด A → B
+- แสดงระยะทางและเวลาโดยประมาณบนแผนที่
+
+---
+
+6.สร้าง API สำหรับค้นหาร้านใกล้ที่สุด
+- รับพิกัดจากผู้ใช้
+- คำนวณ bounding box รอบจุดที่เลือก
+- คืนค่า 5 ร้านที่ใกล้ที่สุด พร้อมระยะทาง
+- จัดการ response ด้วย NextResponse และรองรับ error/fallback
+
+---
+
+<img width="1440" height="900" alt="ภาพถ่ายหน้าจอ 2568-10-13 เวลา 20 02 10" src="https://github.com/user-attachments/assets/e8540ab3-0f05-4add-acf3-a057f19c7ca3" />
+
+---
+
+<img width="1440" height="900" alt="ภาพถ่ายหน้าจอ 2568-10-13 เวลา 20 01 37" src="https://github.com/user-attachments/assets/8bd238d2-c34a-455d-b85f-612a9309394e" />
+
+---
+
 # 📊 Priority Algorithm - ระบบจัดลำดับความสำคัญการจัดส่ง
 
 ## 🎯 ภาพรวม
