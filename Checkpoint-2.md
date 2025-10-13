@@ -1,7 +1,90 @@
 # 🗺️ DeliveryGenie – Map & 7-Eleven Feature
 
 ## DDP (Dynamic Delivery Planner)
+### Step 1 — สร้าง DynamoDB Table
+Key: OrderID (string)
+รองรับฟิลด์เพิ่มเติมเช่น status, latitude, longitude, lastUpdated, items, ddpAmount
 
+### Step 2 — สร้าง IAM Role และ Lambda Functions
+สร้าง Lambda 3 ตัว:
+* create_order — สำหรับสร้างคำสั่งซื้อ (POST)
+```typescript
+import json
+from datetime import datetime
+
+def lambda_handler(event, context):
+order = {
+"OrderID": "ORDER001",
+"status": "pending",
+"latitude": 13.7563,
+"longitude": 100.5018,
+"lastUpdated": datetime.utcnow().isoformat() + "Z",
+"items": [
+{"sku": "SKU1", "qty": 1, "price": 100}
+],
+"totalAmount": 100,
+"tax": 7,
+"shippingFee": 20,
+"ddpAmount": 127
+}
+return {
+'statusCode': 200,
+'body': json.dumps(order)
+}
+```
+* mock_location_update — สำหรับจำลองการอัปเดตตำแหน่ง
+```typescript
+import json
+import random
+from datetime import datetime
+
+
+def lambda_handler(event, context):
+lat = 13.7563 + random.uniform(-0.001, 0.001)
+lon = 100.5018 + random.uniform(-0.001, 0.001)
+
+
+order = {
+"OrderID": "ORDER001",
+"status": "in_transit",
+"latitude": lat,
+"longitude": lon,
+"lastUpdated": datetime.utcnow().isoformat() + "Z"
+}
+
+
+return {
+'statusCode': 200,
+'body': json.dumps(order)
+}
+```
+* get_location — สำหรับดึงตำแหน่งล่าสุด
+```typescript
+import json
+from datetime import datetime
+
+
+def lambda_handler(event, context):
+# จำลองว่า order เคลื่อนไหวแล้วมีตำแหน่งล่าสุด
+order = {
+"OrderID": "ORDER001",
+"status": "in_transit",
+"latitude": 13.7569,
+"longitude": 100.5022,
+"lastUpdated": datetime.utcnow().isoformat() + "Z"
+}
+
+
+return {
+'statusCode': 200,
+'body': json.dumps(order)
+}
+```
+
+### Step 3 — สร้าง Amazon API Gateway
+* POST /orders → Lambda create_order (create new order)
+* POST /location/mock → Lambda mock_location_update (trigger a movement)
+* GET /location → Lambda get_location
 
 
 
