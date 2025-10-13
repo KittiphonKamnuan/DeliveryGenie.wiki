@@ -571,7 +571,7 @@ const weights = {
 4. **วางแผนเส้นทาง** ให้มีประสิทธิภาพ
 
 
-<img width="2940" height="1046" alt="image" src="https://github.com/user-attachments/assets/c38c39af-eb6c-466f-badd-53b0b170fac4" />
+<img width="2940" height="546" alt="image" src="https://github.com/user-attachments/assets/c38c39af-eb6c-466f-badd-53b0b170fac4" />
 
 
 
