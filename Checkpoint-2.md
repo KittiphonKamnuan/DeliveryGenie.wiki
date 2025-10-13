@@ -41,11 +41,11 @@
 
 ---
 
-<img width="1440" height="700" alt="ภาพถ่ายหน้าจอ 2568-10-13 เวลา 20 02 10" src="https://github.com/user-attachments/assets/e8540ab3-0f05-4add-acf3-a057f19c7ca3" />
+<img width="1440" height="500" alt="ภาพถ่ายหน้าจอ 2568-10-13 เวลา 20 02 10" src="https://github.com/user-attachments/assets/e8540ab3-0f05-4add-acf3-a057f19c7ca3" />
 
 ---
 
-<img width="1440" height="700" alt="ภาพถ่ายหน้าจอ 2568-10-13 เวลา 20 01 37" src="https://github.com/user-attachments/assets/8bd238d2-c34a-455d-b85f-612a9309394e" />
+<img width="1440" height="500" alt="ภาพถ่ายหน้าจอ 2568-10-13 เวลา 20 01 37" src="https://github.com/user-attachments/assets/8bd238d2-c34a-455d-b85f-612a9309394e" />
 
 ---
 
