@@ -429,3 +429,123 @@ const weights = {
 2. **วิเคราะห์ Performance** ของแต่ละคนขับ
 3. **ปรับ Weights** ตามข้อมูล feedback
 4. **วางแผนเส้นทาง** ให้มีประสิทธิภาพ
+
+<html><head></head><body><h1>📚 REFERENCES</h1>
+<p>สำหรับ <strong>DeliveryGenie Priority System</strong> - Checkpoint 2</p>
+<hr>
+<h2>🏪 7-Eleven Operations (น้ำหนัก Temperature 30% + Expiration 25%)</h2>
+<p><strong>[1] 7-Eleven Supply Chain Management</strong></p>
+<ul>
+<li><strong>Link:</strong> https://scw-mag.com/news/733-7-eleven/</li>
+<li><strong>ใช้ทำอะไร:</strong> Daily delivery system, 24-hour product cycle, temperature management strategy</li>
+<li><strong>Key Point:</strong> อาหารสดผลิตและส่งภายในวันเดียว, โดนัทหมดอายุใน 24 ชม.</li>
+</ul>
+<p><strong>[2] Japan 7-Eleven Distribution Strategy</strong></p>
+<ul>
+<li><strong>Link:</strong> https://www.matec-conferences.org/articles/matecconf/pdf/2017/14/matecconf_gcmm2017_05045.pdf</li>
+<li><strong>ใช้ทำอะไร:</strong> Temperature categorization by product type</li>
+<li><strong>Key Point:</strong> สินค้าแต่ละประเภทต้องการอุณหภูมิต่างกัน</li>
+</ul>
+<hr>
+<h2>🌡️ Cold Chain Research (Temperature Priority 30%)</h2>
+<p><strong>[3] Time–Temperature Management in Food Cold Chain</strong></p>
+<ul>
+<li>Mercier et al. (2017), Comprehensive Reviews in Food Science</li>
+<li><strong>Link:</strong> https://ift.onlinelibrary.wiley.com/doi/10.1111/1541-4337.12269</li>
+<li><strong>ใช้ทำอะไร:</strong> เหตุผลว่าทำไม Temperature เป็นปัจจัยสำคัญที่สุด</li>
+<li><strong>Key Point:</strong> Temperature abuse เกิดบ่อย, มีผลต่อคุณภาพและความปลอดภัยมากที่สุด</li>
+</ul>
+<p><strong>[4] Machine Learning Temperature Management</strong></p>
+<ul>
+<li>Scientific Reports (2024)</li>
+<li><strong>Link:</strong> https://www.nature.com/articles/s41598-024-70638-6</li>
+<li><strong>ใช้ทำอะไร:</strong> อ้างอิงว่า Temperature = most vital factor for shelf-life</li>
+<li><strong>Key Point:</strong> อุณหภูมิมีผลโดยตรงต่อการเสื่อมสภาพของอาหาร</li>
+</ul>
+<hr>
+<h2>⏰ FEFO Strategy (Expiration Priority 25%)</h2>
+<p><strong>[5] Intelligent Food Logistics</strong></p>
+<ul>
+<li>Jedermann et al. (2017), PMC</li>
+<li><strong>Link:</strong> https://pmc.ncbi.nlm.nih.gov/articles/PMC4006167/</li>
+<li><strong>ใช้ทำอะไร:</strong> FEFO (First-Expired-First-Out) strategy</li>
+<li><strong>Key Point:</strong> จัดส่งสินค้าที่หมดอายุเร็วก่อน เพื่อลดของเสีย</li>
+</ul>
+<p><strong>[6] Economic Impact of Temperature Control</strong></p>
+<ul>
+<li><strong>Link:</strong> https://pmc.ncbi.nlm.nih.gov/articles/PMC8834265/</li>
+<li><strong>ใช้ทำอะไร:</strong> ผลกระทบทางเศรษฐกิจจากการควบคุมอุณหภูมิไม่ดี</li>
+<li><strong>Key Point:</strong> Food losses $750B/year จาก temperature abuse</li>
+</ul>
+<hr>
+<h2>🚚 Last-Mile Delivery (Delivery Window 15% + Customer Priority 15%)</h2>
+<p><strong>[7] Last-Mile Delivery Optimization Review</strong></p>
+<ul>
+<li>MDPI (2025)</li>
+<li><strong>Link:</strong> https://www.mdpi.com/2504-446X/9/3/158</li>
+<li><strong>ใช้ทำอะไร:</strong> AI-driven routing, priority-based optimization</li>
+<li><strong>Key Point:</strong> Same-day delivery จะเติบโตเป็น 35% ภายในปี 2027</li>
+</ul>
+<p><strong>[8] Convenience in Last-Mile Delivery</strong></p>
+<ul>
+<li>PwC Strategy+Business (2018)</li>
+<li><strong>Link:</strong> https://www.strategy-business.com/article/Convenience-Is-Key-in-Last-Mile-Delivery-around-the-World</li>
+<li><strong>ใช้ทำอะไร:</strong> Customer priority และ delivery time windows</li>
+<li><strong>Key Point:</strong> ลูกค้ายอมจ่ายเพิ่มสำหรับ fast delivery</li>
+</ul>
+<hr>
+<h2>📍 Bangkok Context (Problem Statement)</h2>
+<p><strong>[9] Bangkok Traffic Congestion Report</strong></p>
+<ul>
+<li>Traffic Index (2025)</li>
+<li><strong>Link:</strong> https://trafficindex.org/bangkok/</li>
+<li><strong>ใช้ทำอะไร:</strong> Context ของปัญหาการจราจรในกรุงเทพฯ</li>
+<li><strong>Key Point:</strong> กทม. อันดับ 4 โลก, Traffic Index 40.63</li>
+</ul>
+<hr>
+<h2>📖 APA Citation Format</h2>
+<pre><code>[1] O'Connor, T. (2024). 7-Eleven Supply Chain Management. 
+    Supply Chain World Magazine. 
+    https://scw-mag.com/news/733-7-eleven/
+
+[2] MATEC Web of Conferences. (2017). Distribution Strategies 
+    of Convenience Stores in Japan. 
+    https://www.matec-conferences.org/...
+
+[3] Mercier, S., et al. (2017). Time–temperature management 
+    along the food cold chain. Comprehensive Reviews in Food 
+    Science and Food Safety, 16(4), 647-667.
+
+[4] Scientific Reports. (2024). Machine learning-based optimal 
+    temperature management. 
+    https://www.nature.com/articles/s41598-024-70638-6
+
+[5] Jedermann, R., et al. (2017). Reducing food losses by 
+    intelligent food logistics. PMC. 
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC4006167/
+
+[6] PMC. (2022). Economic Impact of Temperature Control. 
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC8834265/
+
+[7] MDPI. (2025). Last-Mile Delivery Optimization Review. 
+    https://www.mdpi.com/2504-446X/9/3/158
+
+[8] PwC. (2018). Convenience Is Key in Last-Mile Delivery. 
+    Strategy+Business.
+
+[9] Traffic Index. (2025). Bangkok Traffic Report. 
+    https://trafficindex.org/bangkok/
+</code></pre>
+<hr>
+<h2>🎯 Summary Table</h2>
+
+Research | Used For | Impact on System
+-- | -- | --
+7-Eleven Operations | Temperature categories | 30% weight
+Cold Chain Management | Temperature priority | 30% weight
+FEFO Strategy | Expiration handling | 25% weight
+Last-Mile Optimization | Delivery urgency | 15% weight
+Customer Convenience | Priority levels | 15% weight
+
+
+<p>**Total Coverage: 100% of algorithm weights based on research</p></body></html>
