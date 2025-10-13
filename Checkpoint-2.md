@@ -579,7 +579,7 @@ const weights = {
 
 
 <h1>User interface</h1>
-* ได้ทำ mockup data สำหรับจำลองการเข้าใช้งานแอพพลิเคชั่น 7-11 delivery และได้ design หน้า user interface เมื่อ user ได้สั่งสินค้าและมีสถานะการจัดส่ง
+* ได้ทำ mockup data สำหรับจำลองการเข้าใช้งานแอพพลิเคชั่น 7-11 delivery และได้ design หน้า user interface เมื่อ user ได้สั่งสินค้าและมีสถานะการจัดส่ง *
 
 
 
