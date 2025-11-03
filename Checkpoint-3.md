@@ -356,7 +356,13 @@ if (typeof lambdaResponse.body === 'string') {
 - [x] คอมโพเนนต์ที่ใช้ซ้ำได้
 - [x] Loading states และ Error handling
 - [x] Responsive design
-
+- [x] สร้าง Real-time Analytics Dashboard
+- [x] หน้าวิเคราะห์ผลงานคนขับรถ (Driver Performance)
+- [x] ระบบแสดงเส้นทางแบบ Interactive Map
+- [x] Core Route Optimization Algorithm
+- [x] Multi-Stop Delivery Optimization (TSP)
+- [x] โมเดลทำนายรูปแบบการจราจร (Traffic Prediction Model)
+- [x] เชื่อมต่อ Real-time Traffic Data จาก Google Maps API
 ---
 
 ## 14. งานที่ต้องทำต่อ 📋
