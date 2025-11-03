@@ -426,7 +426,7 @@ Checkpoint 3 นี้ได้พัฒนาระบบหน้าบ้า�
 
 ---
 
-Team: กิตติธัช, กิตติภณ, พชร, จุติณัฏฐ์
-Course: CS341 Big Data Engineering
-Year: 2568
+**Team:** กิตติธัช, กิตติภณ, พชร, จุติณัฏฐ์  
+**Course:** CS341 Big Data Engineering  
+**Year:** 2568
 
