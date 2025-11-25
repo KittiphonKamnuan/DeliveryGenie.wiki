@@ -26,7 +26,9 @@
 4.Realtime – ส่งตำแหน่งไรเดอร์ให้ลูกค้าเห็นแบบสด ๆ และแจ้งเตือนสถานะออเดอร์
 
 ### Data Flow
-ใส่รูป
+<img width="1159" height="848" alt="Screenshot 2568-11-25 at 20 26 24" src="https://github.com/user-attachments/assets/b31ea8e3-f188-4f1e-a20c-ff2bfcba2dda" />
+<img width="1162" height="916" alt="Screenshot 2568-11-25 at 20 26 42" src="https://github.com/user-attachments/assets/0adbdcde-071d-488c-8971-42cda7c0aa6e" />
+
 
 1.ลูกค้าสั่งออเดอร์
 - ลูกค้าเปิดแอป → เลือกสินค้า → กดสั่ง
