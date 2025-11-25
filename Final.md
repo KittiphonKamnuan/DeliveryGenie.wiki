@@ -4,6 +4,9 @@
 
 ---
 
+<img width="1184" height="909" alt="Screenshot 2568-11-25 at 19 58 52" src="https://github.com/user-attachments/assets/daa070a2-c828-4322-a301-be7ce11b015e" />
+
+
 ## 1. Overall Pipeline Lifecycle
 
 ### 1.1 บทนำ
@@ -88,7 +91,10 @@
   - ได้โมเดลเวอร์ชันใหม่บันทึกลง S3 พร้อม Deploy เพื่อใช้งานในรอบถัดไป
 
 ### 1.2 สถาปัตยกรรมภาพรวม (Diagram)
-ใส่รูป
+<img width="1689" height="534" alt="Screenshot 2568-11-25 at 19 55 49" src="https://github.com/user-attachments/assets/a5873b26-0965-42ae-b2f3-23222821baab" />
+<img width="1401" height="694" alt="Screenshot 2568-11-25 at 19 56 36" src="https://github.com/user-attachments/assets/1cfe9623-b553-478b-b7a0-277803f3deb6" />
+<img width="1670" height="718" alt="Screenshot 2568-11-25 at 19 58 07" src="https://github.com/user-attachments/assets/e78a627b-73f5-4686-8a66-6fb2b7135e1f" />
+
 
 ### 1.3 Flow Step-by-step
 - User action (Customer): เปิดแอป → ขอหา 7‑Eleven ใกล้เคียง → เลือกสินค้า → สร้าง Order
